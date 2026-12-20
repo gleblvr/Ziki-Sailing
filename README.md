@@ -3,9 +3,10 @@
 Independent bilingual marine school and yacht experiences website. English and Hebrew (RTL). GitHub Pages hosting; Supabase integration deferred until owner account is ready.
 
 ## Scope
-- Marine school and course detail pages (primary)
-- Eilat private cruises
-- Caribbean charters
+- Israeli sailing school and course detail pages
+- Canadian sailing school
+- Agam Charters in the Red Sea
+- Refael-Al World Sailing
 - Direct phone and WhatsApp contact only; no payments or booking engine
 - Fixed-layout visual content editor, bilingual content, replaceable images
 
